@@ -1,0 +1,113 @@
+# ───────────────────────────────
+# PyCharm / JetBrains
+# ───────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# ───────────────────────────────
+# Python
+# ───────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ───────────────────────────────
+# Virtual Environments
+# ───────────────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# ───────────────────────────────
+# Jupyter Notebooks
+# ───────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# ───────────────────────────────
+# Data Files (keep raw data local)
+# ───────────────────────────────
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.sqlite
+*.db
+
+# ───────────────────────────────
+# Model Outputs
+# ───────────────────────────────
+*.joblib
+*.model
+*.pt
+*.pth
+*.onnx
+models/
+checkpoints/
+
+# ───────────────────────────────
+# Plot & Report Outputs
+# ───────────────────────────────
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.html
+outputs/
+reports/
+figures/
+
+# ───────────────────────────────
+# Environment Variables & Secrets
+# ───────────────────────────────
+.env
+.env.*
+*.key
+secrets.yml
+config.local.yml
+
+# ───────────────────────────────
+# OS & System
+# ───────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ───────────────────────────────
+# Logs & Temp
+# ───────────────────────────────
+*.log
+*.tmp
+*.temp
+logs/
+tmp/
+
+# ───────────────────────────────
+# Distribution / Build
+# ───────────────────────────────
+dist/
+build/
+*.egg-info/
+.eggs/
+site/
